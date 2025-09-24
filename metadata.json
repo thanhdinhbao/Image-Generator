@@ -1,0 +1,5 @@
+{
+  "name": "Chỉnh Sửa Ảnh",
+  "description": "An application that allows users to creatively generate character images based on the Gemini Nano Banana platform. Users can upload photos, provide descriptions, and generate new images.",
+  "requestFramePermissions": []
+}
